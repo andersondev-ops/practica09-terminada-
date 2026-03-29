@@ -1,0 +1,129 @@
+* { padding: 0;
+    margin: 0;
+    }
+.header {
+    background-image: url(../imagenes/mansion.jpg);
+    height: 500px;
+    background-size: 100%  100% ;
+}    
+
+.titulo{
+    font-size: 60px;
+    color:blanchedalmond;
+    font-family: monospace;
+    margin: 40px;
+    max-height: 40px;
+}
+
+.subtitu{
+    font-size: 20px;
+    color:blanchedalmond;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin: 40px;
+    max-height: 50px;
+}
+
+
+
+.p{
+    color: antiquewhite;
+    border: rgb(133, 62, 18);
+    background: rgb(128, 60, 12);
+    width: 200px;
+    margin-left: 50px;
+}
+.buscador {
+    background: white;
+    padding:20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    width: 550px;
+    margin-top: 30px;
+    margin-left: 93px;
+}
+.titulo2 {
+    font-size: 12px;
+    color: gray;
+    margin: 0;
+}
+
+.campo p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.btn {
+    background: #0b1d2a;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px; 
+    text-align: center;
+}
+.cabeza1 {
+    margin-left: 60px;
+}
+.iconos {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.icono {
+    text-align: center;
+    margin: 0 40px;
+}
+
+.icono i {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.propiedades {
+    padding: 40px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 45%;
+    margin: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card p {
+    margin: 5px 0;
+    font-weight: bold;
+}
+.azul {
+    background: #0b1d2a;
+    color: white;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.formulario {
+    padding: 50px;
+    background: #f5f5f5;
+}
+
+.formulario input,
+.formulario textarea {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}   
